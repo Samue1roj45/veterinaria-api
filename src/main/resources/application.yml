@@ -1,0 +1,12 @@
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://postgres:5432/veterinaria
+    username: postgres
+    password: postgres
+
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 8080
